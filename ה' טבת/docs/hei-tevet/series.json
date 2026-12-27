@@ -1,1 +1,14 @@
-{"title":"ה' טבת","order":["teves"],"titles":{"teves":"Hei Teves 5747"},"cover":"teves/cover.png"}
+{
+  "title": "ה' טבת",
+  "order": [
+    "teves"
+  ],
+  "titles": {
+    "teves": "Hei Teves 5747"
+  },
+  "cover": "teves/cover.png",
+  "slug": "hei-tevet",
+  "slugs": {
+    "teves": "hei-teves"
+  }
+}

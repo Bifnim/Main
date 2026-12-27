@@ -1,0 +1,20 @@
+{
+  "title": "Bifnim",
+  "slug": "main",
+  "folders": {
+    "באתי לגני": {
+      "title": "באתי לגני",
+      "slug": "bati-legani",
+      "series": [
+        "bati-legani"
+      ]
+    },
+    "ה' טבת": {
+      "title": "ה' טבת",
+      "slug": "hei-tevet",
+      "series": [
+        "hei-tevet"
+      ]
+    }
+  }
+}

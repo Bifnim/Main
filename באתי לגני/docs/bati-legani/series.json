@@ -1,1 +1,20 @@
-{"title":"באתי לגני","order":["bosi","iyun","basi5710-17"],"titles":{"bosi":"Bosi LeGani","iyun":"Bosi LeGani · LeIyuna","basi5710-17":"Lessons in Basi LeGani 5710 · Chapter 17"},"cover":"bosi/cover.webp"}
+{
+  "title": "באתי לגני",
+  "order": [
+    "bosi",
+    "iyun",
+    "basi5710-17"
+  ],
+  "titles": {
+    "bosi": "Bosi LeGani",
+    "iyun": "Bosi LeGani · LeIyuna",
+    "basi5710-17": "Lessons in Basi LeGani 5710 · Chapter 17"
+  },
+  "cover": "bosi/cover.webp",
+  "slug": "bati-legani",
+  "slugs": {
+    "bosi": "bosi-legani",
+    "iyun": "bosi-legani-leiyuna",
+    "basi5710-17": "basi5710-17"
+  }
+}

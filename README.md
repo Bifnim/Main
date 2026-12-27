@@ -2,7 +2,7 @@
 
 Public reader editions for [Bifnim](https://bifnim.pages.dev/).
 
-Bifnim-main is included by default. In **Add books**, choose which folders to display. New libraries start with no folders selected.
+The **Bifnim** source is included by default. New libraries start with no folders selected. Open **Add books** and expand **Choose folders** to select the collections you want. On the home page, tap a folder title to collapse or expand it. Its books remain searchable while collapsed.
 
 | Folder | Books |
 | --- | --- |

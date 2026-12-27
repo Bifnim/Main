@@ -6,7 +6,7 @@ Bifnim-main is included by default. In **Add books**, choose which folders to di
 
 | Folder | Books |
 | --- | --- |
-| באתי לבני | Bosi LeGani, LeIyuna and Lessons in Basi LeGani 5710 (chapter 17) |
+| באתי לגני | Bosi LeGani, LeIyuna and Lessons in Basi LeGani 5710 (chapter 17) |
 | ה' טבת | Hei Teves 5747 |
 
 Each library has a Hebrew folder name. Add volumes under `<folder>/docs/<series>/<volume>/`. Each folder inside a library’s `docs/` is a series. Its `series.json` declares a title, optional cover, volume order and display titles. Each native volume contains `book.json`, `toc.json`, `presets.json` and a cover. These four legacy editions retain their original section and word identifiers, scan coordinates and custom layout definitions. They use Bifnim's trusted reader format. For new source books use the validated Bifnim MCP draft format.

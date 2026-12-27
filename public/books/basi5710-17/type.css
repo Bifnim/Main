@@ -1,0 +1,39 @@
+@font-face{font-family:Pointed;src:url("Pointed.woff2") format("woff2");font-display:swap}
+@font-face{font-family:Minion;src:url("Minion.woff2") format("woff2");font-display:swap}
+@font-face{font-family:MinionStrong;font-weight:600;src:url("MinionStrong.woff2") format("woff2");font-display:swap}
+@font-face{font-family:Whitney;src:url("Whitney.woff2") format("woff2");font-display:swap}
+@font-face{font-family:WhitneyStrong;src:url("WhitneyStrong.woff2") format("woff2");font-display:swap}
+@font-face{font-family:FrankRuehl;src:url("FrankRuehl.woff2") format("woff2");font-display:swap}
+
+.kovets .paper p[lang="en"]{
+  font:normal .94em/1.35 Minion,Georgia,serif;
+  text-indent:0;text-align:start;text-align-last:start;hyphens:auto
+}
+.kovets .paper p[lang="en"] sup{font-family:Minion,serif}
+.kovets .paper .body p.english-title{
+  font:normal .78em/1.32 WhitneyStrong,Whitney,sans-serif;letter-spacing:.025em;
+  text-align:center;text-align-last:center;text-wrap:balance;color:var(--accent);margin-bottom:.65em
+}
+.kovets .paper .body p.english-aside{font:normal .83em/1.42 Whitney,Minion,sans-serif}
+.kovets .paper .body p.source-he{font:normal 1.08em/1.32 FrankRuehl,VTFronk,serif;text-indent:0}
+.kovets .paper .body p.parallel-he{font:normal .92em/1.48 Pointed,VTFronk,serif;text-indent:0;color:var(--accent);text-align:start}
+.kovets .paper .body .parallel-he+.english-translation{margin-top:.1em}
+.kovets .paper .body p.english-translation b{font:600 1.09em/1.24 MinionStrong,Minion,serif}
+.kovets .paper .notes:has(p[lang="en"])::before{margin-inline:0 auto}
+.kovets .paper .notes p.english{font-size:.9em}
+.kovets .paper .body p.english.opening-line{ text-indent:1em }
+.kovets .paper .body p.english-title+p.english{ text-indent:0 }
+.kovets .quote-stage[data-align="Justified"] .paper p[lang="en"]:not(.english-title){text-align:justify}
+#notebook blockquote.excerpt{font-family:Minion,Pointed,VTFronk,serif}
+
+/* Keep the reading and selection order of the printed bilingual rows. */
+.kovets .parallel-reading .paper .body:has(> .parallel-he){
+  display:grid;grid-template-columns:minmax(0,37fr) minmax(0,63fr);
+  gap:.45em .7em;align-items:start
+}
+.kovets .parallel-reading .paper .body:has(> .parallel-he)>p{
+  grid-column:1/-1;margin-block-start:0;min-width:0
+}
+.kovets .parallel-reading .paper .body:has(> .parallel-he)>p.parallel-he{grid-column:1}
+.kovets .parallel-reading .paper .body:has(> .parallel-he)>p.english-translation{grid-column:2}
+.justified .kovets #frame .paper .body p:is(.english,.english-aside){text-align:justify}
